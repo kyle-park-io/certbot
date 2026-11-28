@@ -1,1 +1,5 @@
 # certbot
+
+## License
+
+[MIT](LICENSE)
